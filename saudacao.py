@@ -1,4 +1,4 @@
 def saudacao(nome):
-  return f'bm dia, {nome} '
+  return f'Tenha um otimo final de semana, {nome} '
 
 print (saudacao ('Eduardo'))
