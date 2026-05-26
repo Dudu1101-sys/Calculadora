@@ -1,3 +1,2 @@
-def despedida(nome):
-  return f"Até mais, {nome}!"
-  
+def despedida(nome).upper:
+  return f"Até mais, {nome}.upper!"
