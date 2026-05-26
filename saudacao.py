@@ -1,4 +1,8 @@
 def saudacao(nome):
-  return f'Tenha um bom final de semana, {nome} '
+  return f'Tenha um otimo final de semana, {nome} '
 
-print (saudacao ('Eduardo'))
+def soma(n1,n2):
+  resultado = n1 + n2
+  return(resultado)
+
+print(saudacao('Eduardo'))
